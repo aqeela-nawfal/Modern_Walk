@@ -15,7 +15,18 @@ export default async function HomePage() {
 
   // Remove one card from women collection (remove the first item)
   const womenModified = women.slice(1, 8);
-  const menModified = men;
+  // Add one more dress to men collection
+  const extraMen = [
+    {
+      id: 2001,
+      title: "Modern Blazer",
+      price: 89.99,
+      description: "A stylish modern blazer for men.",
+      category: "men's clothing",
+      image: "/cart-images/modernblazer.jpg",
+    },
+  ];
+  const menModified = [...men, ...extraMen];
 
   return (
     <div className="space-y-12">
